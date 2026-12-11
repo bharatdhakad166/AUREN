@@ -1,0 +1,14 @@
+
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Inter, sans-serif;
+    background-color: #f8f9fc;
+    color: #172033;
+  }
+}
