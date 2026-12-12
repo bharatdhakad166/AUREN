@@ -1,4 +1,4 @@
-
+import HamburgerButton from './HamburgerButton'
 import Button from './Button'
 import logo from '../assets/logo.png'
 const Navbar = () => {
@@ -38,7 +38,7 @@ const Navbar = () => {
                     <Button text="Login" variant="secondary" />
                     <Button text="Get Started" variant="primary" />
                 </div>
-
+                <HamburgerButton/>
             </div>
 
         </nav>
