@@ -6,7 +6,7 @@ const Button = ({text, variant = "primary"}) => {
     };
   return (
     <button
-      className={`px-5 py-2.5 rounded-xl font-medium cursor-pointer transition ${styles[variant]}`}
+      className={`p-2 text-[.8rem] md:px-5 md:py-2 md:text-[16px] rounded-xl font-medium cursor-pointer transition ${styles[variant]}`}
     >
         {text}
     </button>

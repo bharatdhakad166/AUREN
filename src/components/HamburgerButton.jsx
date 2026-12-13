@@ -16,8 +16,8 @@ const Checkbox = () => {
 const StyledWrapper = styled.div`
   .burger {
     position: relative;
-    width: 40px;
-    height: 30px;
+    width: 30px;
+    height: 20px;
     background: transparent;
     cursor: pointer;
     display: block;
@@ -30,10 +30,10 @@ const StyledWrapper = styled.div`
   .burger span {
     display: block;
     position: absolute;
-    height: 4px;
+    height: 3px;
     width: 100%;
     background: black;
-    border-radius: 9px;
+    border-radius: 7px;
     opacity: 1;
     left: 0;
     transform: rotate(0deg);
@@ -60,7 +60,7 @@ const StyledWrapper = styled.div`
   .burger input:checked ~ span:nth-of-type(1) {
     transform: rotate(45deg);
     top: 0px;
-    left: 5px;
+    left: 4px;
   }
 
   .burger input:checked ~ span:nth-of-type(2) {
@@ -70,8 +70,8 @@ const StyledWrapper = styled.div`
 
   .burger input:checked ~ span:nth-of-type(3) {
     transform: rotate(-45deg);
-    top: 28px;
-    left: 5px;
+    top: 22px;
+    left: 4px;
   }`;
 
 export default Checkbox;
