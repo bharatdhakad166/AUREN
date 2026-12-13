@@ -70,7 +70,7 @@ const StyledWrapper = styled.div`
 
   .burger input:checked ~ span:nth-of-type(3) {
     transform: rotate(-45deg);
-    top: 20px;
+    top: 22px;
     left: 4px;
   }`;
 
