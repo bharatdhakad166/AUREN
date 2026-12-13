@@ -1,10 +1,15 @@
+
 import styled from 'styled-components';
 
-const Checkbox = () => {
+const Checkbox = ({ isOpen, onToggle }) => {
   return (
     <StyledWrapper>
-      <label className="burger" htmlFor="burger">
-        <input type="checkbox" id="burger" />
+      <label className="burger">
+        <input
+          type="checkbox"
+          checked={isOpen}
+          onChange={onToggle}
+        />
         <span />
         <span />
         <span />
@@ -72,6 +77,7 @@ const StyledWrapper = styled.div`
     transform: rotate(-45deg);
     top: 22px;
     left: 4px;
-  }`;
+  }
+`;
 
 export default Checkbox;
